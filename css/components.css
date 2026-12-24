@@ -335,8 +335,9 @@ button.os-status__item:active {
 }
 .os-ribbon__tab.is-active::after { transform: none; }
 .os-ribbon__tab.is-contextual {
-  color: var(--app-slides);
-  background: color-mix(in srgb, var(--app-slides) 10%, transparent);
+  
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
 }
 
 .os-ribbon__picker {
@@ -414,6 +415,8 @@ button.os-status__item:active {
 .os-rb__group-label { display: none; }
 
 .os-rb__group.is-folded { padding: 0 2px; }
+
+.os-rb__group.is-folded > .os-rb__group-items { display: none; }
 
 .os-rb__group-btn {
   display: flex;

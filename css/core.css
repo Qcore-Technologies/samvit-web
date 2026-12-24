@@ -32,6 +32,8 @@
   --accent-ring:   rgba(47, 111, 235, .38);
 
   
+
+  
   --app-writer:    #0b7471;
   --app-sheets:    #6458c9;
   --app-slides:    #7b6704;
@@ -136,6 +138,30 @@
   --ease-emph: cubic-bezier(.3, 1.4, .5, 1);
 
   color-scheme: light;
+}
+
+body.app-writer    { --app-color: var(--app-writer); }
+body.app-sheets    { --app-color: var(--app-sheets); }
+body.app-slides    { --app-color: var(--app-slides); }
+body.app-draw      { --app-color: var(--app-draw); }
+body.app-base      { --app-color: var(--app-base); }
+body.app-notes     { --app-color: var(--app-notes); }
+body.app-contacts  { --app-color: var(--app-contacts); }
+body.app-meet      { --app-color: var(--app-meet); }
+body.app-pdf       { --app-color: var(--app-pdf); }
+body.app-calendar  { --app-color: var(--app-calendar); }
+body.app-image     { --app-color: var(--app-image); }
+body.app-forms     { --app-color: var(--app-forms); }
+body.app-design    { --app-color: var(--app-design); }
+
+body {
+  
+  --accent:        var(--app-color, #2f6feb);
+  --accent-hover:  color-mix(in srgb, var(--app-color, #2f6feb) 88%, var(--fg));
+  --accent-active: color-mix(in srgb, var(--app-color, #2f6feb) 76%, var(--fg));
+  --accent-soft:   color-mix(in srgb, var(--app-color, #2f6feb) 14%, var(--surface));
+  --accent-ink:    color-mix(in srgb, var(--app-color, #2f6feb) 82%, var(--fg));
+  --accent-ring:   color-mix(in srgb, var(--app-color, #2f6feb) 38%, transparent);
 }
 
 @media (prefers-color-scheme: dark) {
